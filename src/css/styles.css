@@ -1885,3 +1885,58 @@ details > summary .icon {
   gap: 0.25rem;
   padding: 0.25rem 0;
 }
+
+/* ---------- Simple-mode shell (nav + tool page frame) ---------- */
+
+nav[data-simple-nav] {
+  background: rgba(34, 34, 34, 0.76);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-bottom-color: rgba(255, 255, 255, 0.07);
+}
+
+nav[data-simple-nav] .nav-private {
+  margin-left: auto;
+  font-size: 13px;
+  color: #a5b4fc;
+}
+
+@media (max-width: 400px) {
+  nav[data-simple-nav] .nav-private {
+    display: none;
+  }
+}
+
+nav[data-simple-nav] ~ #uploader {
+  background:
+    radial-gradient(60% 320px at 50% 0, rgba(99, 102, 241, 0.16), transparent),
+    rgb(34, 34, 34);
+}
+
+nav[data-simple-nav] ~ #uploader #tool-uploader {
+  background: #262628;
+  border-color: rgba(255, 255, 255, 0.09);
+  border-radius: 20px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+}
+
+nav[data-simple-nav] ~ #uploader #tool-uploader h1 {
+  font-size: clamp(1.75rem, 6vw, 2.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+nav[data-simple-nav] ~ #uploader #drop-zone {
+  background: #1f1f21;
+  border-color: rgba(165, 180, 252, 0.32);
+  border-radius: 16px;
+  transition:
+    border-color 160ms ease-out,
+    background-color 160ms ease-out;
+}
+
+nav[data-simple-nav] ~ #uploader #drop-zone:hover,
+nav[data-simple-nav] ~ #uploader #drop-zone.drag-over {
+  background: #25252a;
+  border-color: #818cf8;
+}

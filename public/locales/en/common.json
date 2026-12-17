@@ -386,6 +386,14 @@
     "title": "PDF Tools",
     "subtitle": "Select a tool to get started"
   },
+  "redesign": {
+    "navPrivate": "Files stay on your device",
+    "eyebrow": "Runs in your browser",
+    "titleA": "Every PDF tool.",
+    "titleB": "Nothing leaves your device.",
+    "sub": "Merge, split, compress, sign and convert. No upload, no account.",
+    "allTools": "All tools"
+  },
   "disabledTool": {
     "title": "Tool Unavailable",
     "heading": "This tool has been disabled",
