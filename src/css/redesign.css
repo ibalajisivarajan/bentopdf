@@ -220,22 +220,6 @@
   );
 }
 
-/* Back layer: moves at ~82% of scroll speed */
-.hs-grid {
-  position: absolute;
-  inset: auto -30% 0 -30%;
-  height: 62%;
-  background-image:
-    linear-gradient(rgba(165, 180, 252, 0.16) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(165, 180, 252, 0.16) 1px, transparent 1px);
-  background-size: 56px 56px;
-  transform-origin: 50% 100%;
-  transform: translate3d(0, calc(var(--y) * 0.18), 0) perspective(640px)
-    rotateX(64deg);
-  -webkit-mask-image: linear-gradient(transparent, #000 60%, transparent);
-  mask-image: linear-gradient(transparent, #000 60%, transparent);
-}
-
 .hs-float {
   position: absolute;
   left: var(--sx);
@@ -276,9 +260,7 @@
     rgba(99, 102, 241, 0.1),
     rgba(99, 102, 241, 0.02)
   );
-  box-shadow:
-    0 0 28px rgba(99, 102, 241, 0.3),
-    inset 0 0 36px rgba(99, 102, 241, 0.1);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
 }
 
 .pg-paper {
@@ -323,7 +305,6 @@
   height: calc(var(--pw) * 0.2);
   border-radius: 6px;
   background: var(--ind);
-  box-shadow: 0 0 24px rgba(99, 102, 241, 0.55);
 }
 
 /* Front layer: moves faster than the page */
